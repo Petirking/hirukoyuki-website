@@ -180,6 +180,8 @@ const paymentNote = document.querySelector('.payment-note');
 let selectedPaymentMethod = null;
 
 function updateCartCount() {
+    if (!cartCountEl) return;
+
     const totalItems = cartState.items.reduce((sum, item) => sum + item.quantity, 0);
     cartCountEl.textContent = totalItems;
     cartCountEl.style.display = totalItems > 0 ? 'inline-flex' : 'none';
@@ -199,6 +201,8 @@ function calculateFees(subtotal) {
 }
 
 function renderCartItems() {
+    if (!cartItemsContainer || !cartTotalEl) return;
+
     cartItemsContainer.innerHTML = '';
 
     if (cartState.items.length === 0) {
@@ -307,6 +311,8 @@ function changeQuantity(name, delta) {
 }
 
 function openCart() {
+    if (!cartOverlay || !cartDrawer) return;
+
     cartOverlay.classList.add('visible');
     cartDrawer.classList.add('visible');
     cartOverlay.classList.remove('hidden');
@@ -314,6 +320,8 @@ function openCart() {
 }
 
 function closeCart() {
+    if (!cartOverlay || !cartDrawer) return;
+
     cartOverlay.classList.remove('visible');
     cartDrawer.classList.remove('visible');
     setTimeout(() => {
@@ -323,6 +331,10 @@ function closeCart() {
 }
 
 function initCart() {
+    if (!cartOverlay || !cartDrawer || !cartItemsContainer || !cartTotalEl || !cartCountEl || !cartCloseBtn || !checkoutBtn) {
+        return;
+    }
+
     document.querySelectorAll('.btn.btn-outline:not(.quick-add-btn), .product-line:not(.quick-add-btn)').forEach(button => {
         button.addEventListener('click', function() {
             const name = this.dataset.name;

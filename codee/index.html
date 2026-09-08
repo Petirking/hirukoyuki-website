@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CODEE' verification hub for temporary code validation and future admin-compatible records.">
+    <title>CODEE' | Hiruko Yuki</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>HIRUKO YUKI</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Shop</a></li>
+                <li><a href="/#about">About</a></li>
+                <li><a href="/#contact">Contact</a></li>
+                <li><button type="button" id="loginBtn" class="btn btn-outline">Login</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="codee-shell">
+        <div class="codee-card">
+            <span class="codee-badge">CODEE'</span>
+            <h1>CODEE'</h1>
+            <p class="codee-subtitle">Enter a verification code to check its status and continue through the CODEE' flow.</p>
+
+            <form id="codee-form" class="codee-form" novalidate>
+                <label for="codee-input" class="codee-label">Numeric Code</label>
+                <div class="codee-input-wrap">
+                    <input id="codee-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="5" placeholder="Enter code" aria-label="Enter CODEE code">
+                </div>
+
+                <div id="codee-message" class="codee-message" aria-live="polite"></div>
+                <button type="submit" class="btn btn-primary codee-submit-btn">CHECK CODE</button>
+            </form>
+
+            <div class="codee-meta">
+                <span>Temporary test validation</span>
+            </div>
+        </div>
+    </main>
+
+    <div class="login-modal hidden">
+        <div class="login-overlay"></div>
+        <div class="login-content">
+            <button type="button" class="login-close" aria-label="Close login modal">×</button>
+            <h2>Login</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label for="login-identifier">Username or Email</label>
+                    <input type="text" id="login-identifier" placeholder="Enter username or email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <p class="login-message"></p>
+            <p class="or-divider">OR</p>
+            <p>Don't have an account? <button type="button" id="registerLink" class="link-btn">Register</button></p>
+        </div>
+    </div>
+
+    <div class="register-modal hidden">
+        <div class="register-overlay"></div>
+        <div class="register-content">
+            <button type="button" class="register-close" aria-label="Close register modal">×</button>
+            <h2>Register</h2>
+            <form class="register-form">
+                <div class="form-group">
+                    <label for="register-username">Username</label>
+                    <input type="text" id="register-username" placeholder="Choose a username" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-phone">Phone</label>
+                    <input type="tel" id="register-phone" placeholder="Enter your phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+            <p class="register-message"></p>
+            <p>Already have an account? <button type="button" id="loginLink" class="link-btn">Login</button></p>
+        </div>
+    </div>
+
+    <script src="../script.js?v=2"></script>
+    <script src="../codee.js"></script>
+</body>
+</html>
