@@ -3,222 +3,200 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#123a66">
-    <meta name="description" content="Hiruko Yuki Corp develops education, digital services and merchandise.">
+    <meta name="theme-color" content="#07111f">
+    <meta name="description" content="Hiruko Yuki Corp — education, digital services and merchandise.">
     <title>Hiruko Yuki Corp</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="topbar" id="top">
       <nav class="nav shell" aria-label="Main navigation">
-        <a class="identity" href="#top" aria-label="Hiruko Yuki Corp home">
-          <span class="identity-mark">HY</span>
-          <span class="identity-name">HIRUKO YUKI <b>CORP</b></span>
+        <a class="brand" href="#top">
+          <span class="brand-signal" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>HIRUKO YUKI <b>CORP</b></span>
         </a>
-        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
-          <span></span><span></span>
-        </button>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
         <div class="nav-menu">
-          <a href="#organisation" data-i18n="nav.organisation">Organisation</a>
-          <a href="#divisions" data-i18n="nav.divisions">Divisions</a>
-          <a href="#work" data-i18n="nav.work">Work</a>
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#platform" data-i18n="nav.platform">Divisions</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
           <a href="#careers" data-i18n="nav.careers">Careers</a>
-          <a class="nav-action" href="#contact" data-i18n="nav.contact">Contact</a>
-          <button class="language-button" type="button" aria-label="Switch to Bahasa Melayu">BM</button>
+          <a class="nav-cta" href="#contact" data-i18n="nav.contact">Get in touch <span>↗</span></a>
         </div>
       </nav>
     </header>
 
     <main>
       <section class="hero">
-        <div class="shell hero-layout">
-          <div class="hero-main reveal">
-            <p class="kicker" data-i18n="hero.kicker">Independent organisation / Malaysia</p>
-            <h1 data-i18n="hero.title">Building useful work across education and digital services.</h1>
-            <p class="hero-summary" data-i18n="hero.summary">Hiruko Yuki Corp brings learning, customer support and merchandise under a clear, considered organisation.</p>
+        <div class="hero-grid-shell">
+          <div class="hero-copy shell-width reveal">
+            <p class="eyebrow"><span class="live-dot"></span><span data-i18n="hero.eyebrow">System active / Organisation 2026</span></p>
+            <h1 data-i18n="hero.title">Building what comes next.</h1>
+            <p class="hero-lede" data-i18n="hero.lede">Education, digital services and merchandise — operated through one forward-looking organisation.</p>
             <div class="hero-actions">
-              <a class="button button-blue" href="#divisions" data-i18n="hero.divisions">Explore divisions</a>
-              <a class="button button-text" href="#contact" data-i18n="hero.contact">Contact the team <span>→</span></a>
+              <a class="button button-primary" href="#platform" data-i18n="hero.primary">Explore our divisions</a>
+              <a class="button button-ghost" href="#contact" data-i18n="hero.secondary">Talk to the team <span>↗</span></a>
             </div>
           </div>
 
-          <aside class="hero-panel reveal" aria-label="Organisation overview">
-            <div class="panel-head">
-              <span data-i18n="panel.label">Organisation overview</span>
-              <span>HYC—01</span>
+          <div class="hero-visual" aria-label="Hiruko Yuki platform overview">
+            <div class="visual-grid"></div>
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="system-panel">
+              <header>
+                <span>HYC / CORE SYSTEM</span>
+                <span class="panel-status"><i></i> ONLINE</span>
+              </header>
+              <div class="system-map">
+                <div class="map-core">
+                  <span>H</span>
+                  <small>HYC</small>
+                </div>
+                <div class="map-node node-education"><span>01</span><b data-i18n="node.education">Education</b></div>
+                <div class="map-node node-services"><span>02</span><b data-i18n="node.services">Digital Services</b></div>
+                <div class="map-node node-merch"><span>03</span><b data-i18n="node.merch">Merchandise</b></div>
+                <svg viewBox="0 0 600 430" aria-hidden="true">
+                  <path d="M300 215C230 215 210 115 120 98"/>
+                  <path d="M300 215C380 215 402 118 492 98"/>
+                  <path d="M300 215C300 260 300 310 300 350"/>
+                </svg>
+              </div>
+              <footer>
+                <span data-i18n="panel.footer">One organisation</span>
+                <span>HYC.2026</span>
+              </footer>
             </div>
-            <div class="panel-row">
-              <span>01</span>
-              <div><strong data-i18n="panel.education">Education</strong><small data-i18n="panel.educationText">Learning and development</small></div>
-              <b>↗</b>
-            </div>
-            <div class="panel-row">
-              <span>02</span>
-              <div><strong data-i18n="panel.services">Online Services</strong><small data-i18n="panel.servicesText">Digital and customer support</small></div>
-              <b>↗</b>
-            </div>
-            <div class="panel-row">
-              <span>03</span>
-              <div><strong data-i18n="panel.merch">Merchandise</strong><small data-i18n="panel.merchText">Custom and purposeful items</small></div>
-              <b>↗</b>
-            </div>
-            <div class="panel-status">
-              <span class="status-dot"></span>
-              <span data-i18n="panel.status">Team development in progress</span>
-            </div>
-          </aside>
+          </div>
         </div>
-      </section>
-
-      <section class="principles" aria-label="Core principles">
-        <div class="shell principles-grid">
-          <p><span>01</span><strong data-i18n="principles.one">People-led</strong></p>
-          <p><span>02</span><strong data-i18n="principles.two">Clear communication</strong></p>
-          <p><span>03</span><strong data-i18n="principles.three">Practical outcomes</strong></p>
-        </div>
-      </section>
-
-      <section class="section organisation" id="organisation">
-        <div class="shell organisation-layout">
-          <header class="section-index reveal">
-            <span>01</span>
-            <p data-i18n="organisation.kicker">The organisation</p>
-          </header>
-          <div class="organisation-content reveal">
-            <h2 data-i18n="organisation.title">One organisation, with clear areas of work.</h2>
-            <div class="organisation-copy">
-              <p data-i18n="organisation.lead">Hiruko Yuki Corp is being developed as a practical, people-focused organisation rather than a collection of unrelated activities.</p>
-              <p data-i18n="organisation.body">Our current priority is to establish education and digital services properly, with merchandise and new collaborations developed as the team grows.</p>
-            </div>
+        <div class="hero-ticker" aria-hidden="true">
+          <div>
+            <span>EDUCATION</span><i></i><span>DIGITAL SERVICES</span><i></i><span>CUSTOMER SUPPORT</span><i></i><span>MERCHANDISE</span><i></i><span>DEVELOPMENT</span>
           </div>
         </div>
       </section>
 
-      <section class="section divisions" id="divisions">
+      <section class="section about" id="about">
+        <div class="shell about-grid">
+          <header class="section-label reveal"><span>01</span><p data-i18n="about.label">Organisation profile</p></header>
+          <div class="about-main reveal">
+            <p class="section-kicker" data-i18n="about.kicker">Why Hiruko Yuki exists</p>
+            <h2 data-i18n="about.title">An organisation built around useful, human outcomes.</h2>
+            <div class="about-columns">
+              <p data-i18n="about.lead">Hiruko Yuki Corp is developing a connected approach to education, digital support and merchandise.</p>
+              <p data-i18n="about.body">We are starting with clear foundations: dependable communication, practical services and a team culture that leaves room for careful growth. The organisation is structured to expand without losing its purpose.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="platform" id="platform">
         <div class="shell">
-          <header class="section-heading reveal">
-            <div class="section-index inline"><span>02</span><p data-i18n="divisions.kicker">Areas of work</p></div>
-            <h2 data-i18n="divisions.title">Our divisions</h2>
+          <header class="platform-head reveal">
+            <div class="section-label dark"><span>02</span><p data-i18n="platform.label">Core divisions</p></div>
+            <h2 data-i18n="platform.title">Three systems.<br>One operating standard.</h2>
           </header>
 
-          <div class="division-list">
-            <article class="division-row reveal">
-              <span class="division-number">01</span>
-              <div class="division-name">
-                <h3 data-i18n="divisions.education">Education</h3>
-                <p data-i18n="divisions.educationText">Learning support and educational resources</p>
+          <div class="division-stack">
+            <article class="division reveal">
+              <span class="division-index">01</span>
+              <div class="division-icon education-icon" aria-hidden="true"><b>HY</b></div>
+              <div class="division-copy">
+                <p data-i18n="platform.educationLabel">Learning & development</p>
+                <h3 data-i18n="platform.education">Education</h3>
+                <p data-i18n="platform.educationBody">Accessible learning resources and development opportunities designed for individuals and organised groups.</p>
               </div>
-              <p class="division-description" data-i18n="divisions.educationBody">Clear, approachable learning opportunities for individuals and organised groups.</p>
-              <a href="#contact" aria-label="Enquire about education">↗</a>
+              <a href="#contact" aria-label="Enquire about education"><span>↗</span></a>
             </article>
-            <article class="division-row featured reveal">
-              <span class="division-number">02</span>
-              <div class="division-name">
-                <h3 data-i18n="divisions.services">Online Services</h3>
-                <p data-i18n="divisions.servicesText">Digital support and customer service</p>
+            <article class="division division-active reveal">
+              <span class="division-index">02</span>
+              <div class="division-icon service-icon" aria-hidden="true">
+                <i></i><i></i><i></i>
               </div>
-              <p class="division-description" data-i18n="divisions.servicesBody">Practical online assistance and customer support, delivered with care and clear communication.</p>
-              <a href="#contact" aria-label="Enquire about online services">↗</a>
+              <div class="division-copy">
+                <p data-i18n="platform.servicesLabel">Digital operations</p>
+                <h3 data-i18n="platform.services">Online Services</h3>
+                <p data-i18n="platform.servicesBody">Clear, practical digital support and customer service across a growing range of online needs.</p>
+              </div>
+              <a href="#contact" aria-label="Enquire about online services"><span>↗</span></a>
             </article>
-            <article class="division-row reveal">
-              <span class="division-number">03</span>
-              <div class="division-name">
-                <h3 data-i18n="divisions.merch">Merchandise</h3>
-                <p data-i18n="divisions.merchText">Useful items and custom products</p>
+            <article class="division reveal">
+              <span class="division-index">03</span>
+              <div class="division-icon merch-icon" aria-hidden="true"><b>H</b></div>
+              <div class="division-copy">
+                <p data-i18n="platform.merchLabel">Objects & identity</p>
+                <h3 data-i18n="platform.merch">Merchandise</h3>
+                <p data-i18n="platform.merchBody">Purposeful custom items for communities, organisations, events and identity-led projects.</p>
               </div>
-              <p class="division-description" data-i18n="divisions.merchBody">Thoughtfully produced merchandise for organisations, communities and special events.</p>
-              <a href="#work" aria-label="View merchandise work">↗</a>
+              <a href="#projects" aria-label="View merchandise projects"><span>↗</span></a>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section work" id="work">
+      <section class="projects" id="projects">
         <div class="shell">
-          <header class="section-heading reveal">
-            <div class="section-index inline"><span>03</span><p data-i18n="work.kicker">Current direction</p></div>
-            <h2 data-i18n="work.title">Work in view</h2>
+          <header class="projects-head reveal">
+            <div class="section-label"><span>03</span><p data-i18n="projects.label">Selected work</p></div>
+            <h2 data-i18n="projects.title">What is being built.</h2>
           </header>
-
-          <div class="work-grid">
-            <article class="work-item work-item-wide reveal">
-              <div class="work-visual education-visual">
-                <span>LEARN / 01</span>
-                <div class="document-stack"><i></i><i></i><i></i></div>
+          <div class="project-grid">
+            <article class="project project-wide reveal">
+              <div class="project-screen education-screen">
+                <div class="screen-bar"><span>LEARNING MODULE</span><b>01</b></div>
+                <div class="course-card"><i></i><div><b>HYC / LEARN</b><span>Structured resource</span></div></div>
               </div>
-              <div class="work-caption">
-                <p data-i18n="work.education">Education</p>
-                <h3 data-i18n="work.educationTitle">Structured learning resources</h3>
-                <span>2026</span>
-              </div>
+              <div class="project-meta"><p data-i18n="projects.education">Education</p><h3 data-i18n="projects.educationTitle">Learning made more accessible</h3><span>2026</span></div>
             </article>
-            <article class="work-item reveal">
-              <div class="work-visual support-visual">
-                <span>SUPPORT / 02</span>
-                <div class="support-mark"><b>HY</b><small>Service desk</small></div>
+            <article class="project reveal">
+              <div class="project-screen service-screen">
+                <div class="screen-bar"><span>SUPPORT DESK</span><b>02</b></div>
+                <div class="support-ring"><b>HY</b><span>SUPPORT</span></div>
               </div>
-              <div class="work-caption">
-                <p data-i18n="work.services">Online Services</p>
-                <h3 data-i18n="work.servicesTitle">Clear customer support</h3>
-                <span>2026</span>
-              </div>
+              <div class="project-meta"><p data-i18n="projects.services">Digital Services</p><h3 data-i18n="projects.servicesTitle">A more human support system</h3><span>2026</span></div>
             </article>
-            <article class="work-item reveal">
-              <div class="work-visual merch-visual">
-                <span>OBJECT / 03</span>
-                <div class="object-mark"><b>H</b></div>
+            <article class="project reveal">
+              <div class="project-screen merch-screen">
+                <div class="screen-bar"><span>OBJECT SERIES</span><b>03</b></div>
+                <div class="object-box"><b>HY</b></div>
               </div>
-              <div class="work-caption">
-                <p data-i18n="work.merch">Merchandise</p>
-                <h3 data-i18n="work.merchTitle">Identity through objects</h3>
-                <span>Coming soon</span>
-              </div>
+              <div class="project-meta"><p data-i18n="projects.merch">Merchandise</p><h3 data-i18n="projects.merchTitle">Objects with organisational identity</h3><span>Development</span></div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section updates">
-        <div class="shell updates-layout">
-          <header class="section-index reveal">
-            <span>04</span>
-            <p data-i18n="updates.kicker">Latest updates</p>
-          </header>
-          <div class="update-list reveal">
-            <article>
-              <time>2026</time>
-              <div><h3 data-i18n="updates.first">Hiruko Yuki Corp has begun a new organisational chapter.</h3><p data-i18n="updates.firstText">The organisation is establishing education and online services under one clear identity.</p></div>
-            </article>
-            <article>
-              <time>Next</time>
-              <div><h3 data-i18n="updates.second">Team and division updates are in development.</h3><p data-i18n="updates.secondText">Recruitment and operational updates will be published as teams are confirmed.</p></div>
-            </article>
+      <section class="news" id="news">
+        <div class="shell news-grid">
+          <header class="section-label reveal"><span>04</span><p data-i18n="news.label">Latest signal</p></header>
+          <div class="news-list reveal">
+            <article><time>2026.01</time><div><h3 data-i18n="news.first">Hiruko Yuki Corp begins organisation development.</h3><p data-i18n="news.firstBody">Education and online services are being established under one operating identity.</p></div></article>
+            <article><time>Next</time><div><h3 data-i18n="news.second">Team structure and recruitment updates.</h3><p data-i18n="news.secondBody">Division and collaboration information will be published as the team is confirmed.</p></div></article>
           </div>
         </div>
       </section>
 
       <section class="careers" id="careers">
-        <div class="shell careers-layout reveal">
+        <div class="shell careers-grid reveal">
           <div>
-            <p class="kicker" data-i18n="careers.kicker">Careers / Collaboration</p>
-            <h2 data-i18n="careers.title">Help build the organisation.</h2>
+            <p class="careers-kicker" data-i18n="careers.kicker">Careers / Collaboration</p>
+            <h2 data-i18n="careers.title">Build the system with us.</h2>
           </div>
-          <div>
-            <p data-i18n="careers.body">We welcome people with sound judgement, curiosity and commitment across development, education, operations and customer support.</p>
-            <a class="button button-white" href="#contact" data-i18n="careers.button">Introduce yourself</a>
+          <div class="careers-copy">
+            <p data-i18n="careers.body">We are looking for dependable people across development, education, operations and customer service — especially those ready to build before the structure is complete.</p>
+            <a class="button button-light" href="#contact" data-i18n="careers.button">Introduce yourself</a>
           </div>
         </div>
       </section>
 
-      <section class="section contact" id="contact">
-        <div class="shell contact-layout">
-          <div class="contact-intro reveal">
-            <header class="section-index"><span>05</span><p data-i18n="contact.kicker">Enquiries</p></header>
-            <h2 data-i18n="contact.title">Start a conversation.</h2>
-            <p data-i18n="contact.body">Select a topic and provide a short description of what you need.</p>
-            <a class="contact-whatsapp" href="https://wa.me/?text=Hello%20Hiruko%20Yuki%20Corp" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
+      <section class="contact" id="contact">
+        <div class="shell contact-grid">
+          <div class="contact-copy reveal">
+            <header class="section-label"><span>05</span><p data-i18n="contact.label">Start a dialogue</p></header>
+            <h2 data-i18n="contact.title">Tell us what you need.</h2>
+            <p data-i18n="contact.body">Select a topic and share enough context for the relevant team to respond.</p>
+            <a class="whatsapp" href="https://wa.me/?text=Hello%20Hiruko%20Yuki%20Corp" target="_blank" rel="noopener"><i></i><span>WhatsApp</span><b>↗</b></a>
           </div>
-
           <form class="contact-form reveal" id="contact-form">
             <label><span data-i18n="form.topic">Topic</span><select name="topic"><option data-i18n="form.general">General enquiry</option><option data-i18n="form.education">Education</option><option data-i18n="form.services">Online services</option><option data-i18n="form.merch">Merchandise</option><option data-i18n="form.careers">Careers</option></select></label>
             <div class="form-row">
@@ -226,31 +204,22 @@
               <label><span data-i18n="form.email">Email</span><input type="email" name="email" autocomplete="email" required></label>
             </div>
             <label><span data-i18n="form.message">Message</span><textarea name="message" rows="5" required></textarea></label>
-            <div class="form-submit"><button class="button button-blue" type="submit" data-i18n="form.submit">Send enquiry</button><p class="form-status" role="status"></p></div>
+            <div class="form-footer"><button class="button button-primary" type="submit" data-i18n="form.submit">Send enquiry</button><p class="form-status" role="status"></p></div>
           </form>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="shell footer-main">
+      <div class="shell footer-grid">
         <div>
-          <a class="identity identity-light" href="#top"><span class="identity-mark">HY</span><span class="identity-name">HIRUKO YUKI <b>CORP</b></span></a>
+          <a class="brand brand-light" href="#top"><span class="brand-signal"><i></i><i></i><i></i></span><span>HIRUKO YUKI <b>CORP</b></span></a>
           <p data-i18n="footer.summary">Education / Digital Services / Merchandise</p>
         </div>
-        <nav aria-label="Footer navigation">
-          <a href="#organisation" data-i18n="nav.organisation">Organisation</a>
-          <a href="#divisions" data-i18n="nav.divisions">Divisions</a>
-          <a href="#work" data-i18n="nav.work">Work</a>
-          <a href="#careers" data-i18n="nav.careers">Careers</a>
-        </nav>
-        <nav aria-label="Legal navigation">
-          <a href="#contact" data-i18n="footer.contact">Contact</a>
-          <a href="#" data-i18n="footer.privacy">Privacy</a>
-          <a href="#" data-i18n="footer.terms">Terms</a>
-        </nav>
+        <nav><a href="#about" data-i18n="nav.about">About</a><a href="#platform" data-i18n="nav.platform">Divisions</a><a href="#projects" data-i18n="nav.projects">Projects</a></nav>
+        <nav><a href="#careers" data-i18n="nav.careers">Careers</a><a href="#contact" data-i18n="nav.contact">Contact</a><a href="#">Privacy</a></nav>
       </div>
-      <div class="shell footer-bottom"><p>© <span id="year"></span> Hiruko Yuki Corp.</p><p data-i18n="footer.rights">All rights reserved.</p></div>
+      <div class="shell footer-bottom"><p>© <span id="year"></span> Hiruko Yuki Corp.</p><p data-i18n="footer.status">Independent organisation / Malaysia</p></div>
     </footer>
     <script src="script.js"></script>
   </body>

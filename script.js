@@ -1,105 +1,56 @@
 const translations = {
   ms: {
-    "nav.organisation": "Organisasi",
-    "nav.divisions": "Bahagian",
-    "nav.work": "Karya",
-    "nav.careers": "Kerjaya",
-    "nav.contact": "Hubungi",
-    "hero.kicker": "Organisasi bebas / Malaysia",
-    "hero.title": "Membina kerja berguna merentasi pendidikan dan perkhidmatan digital.",
-    "hero.summary": "Hiruko Yuki Corp menyatukan pembelajaran, sokongan pelanggan dan merchandise dalam satu organisasi yang jelas dan teratur.",
-    "hero.divisions": "Teroka bahagian",
-    "hero.contact": "Hubungi pasukan <span>→</span>",
-    "panel.label": "Profil organisasi",
-    "panel.education": "Pendidikan",
-    "panel.educationText": "Pembelajaran dan perkembangan",
-    "panel.services": "Perkhidmatan Dalam Talian",
-    "panel.servicesText": "Sokongan digital dan pelanggan",
-    "panel.merch": "Merchandise",
-    "panel.merchText": "Produk tersuai dan bermakna",
-    "panel.status": "Pembangunan pasukan sedang berjalan",
-    "principles.one": "Berpusatkan manusia",
-    "principles.two": "Komunikasi jelas",
-    "principles.three": "Hasil praktikal",
-    "organisation.kicker": "Organisasi",
-    "organisation.title": "Satu organisasi, dengan bidang kerja yang jelas.",
-    "organisation.lead": "Hiruko Yuki Corp dibangunkan sebagai organisasi praktikal dan berpusatkan manusia, bukan kumpulan aktiviti yang tidak berkaitan.",
-    "organisation.body": "Keutamaan kami kini ialah membina pendidikan dan perkhidmatan digital dengan baik, diikuti merchandise dan kolaborasi baharu seiring pertumbuhan pasukan.",
-    "divisions.kicker": "Bidang kerja",
-    "divisions.title": "Bahagian kami",
-    "divisions.education": "Pendidikan",
-    "divisions.educationText": "Sokongan pembelajaran dan sumber pendidikan",
-    "divisions.educationBody": "Peluang pembelajaran yang jelas dan mudah diikuti untuk individu serta kumpulan.",
-    "divisions.services": "Perkhidmatan Dalam Talian",
-    "divisions.servicesText": "Sokongan digital dan pelanggan",
-    "divisions.servicesBody": "Bantuan dalam talian dan sokongan pelanggan yang praktikal, teliti serta mudah difahami.",
-    "divisions.merch": "Merchandise",
-    "divisions.merchText": "Produk berguna dan tersuai",
-    "divisions.merchBody": "Merchandise yang difikirkan secara teliti untuk organisasi, komuniti dan acara.",
-    "work.kicker": "Arah semasa",
-    "work.title": "Karya dalam perhatian",
-    "work.education": "Pendidikan",
-    "work.educationTitle": "Sumber pembelajaran tersusun",
-    "work.services": "Perkhidmatan Dalam Talian",
-    "work.servicesTitle": "Sokongan pelanggan yang jelas",
-    "work.merch": "Merchandise",
-    "work.merchTitle": "Identiti melalui objek",
-    "updates.kicker": "Kemas kini terkini",
-    "updates.first": "Hiruko Yuki Corp memulakan bab organisasi baharu.",
-    "updates.firstText": "Organisasi sedang membina pendidikan dan perkhidmatan dalam talian di bawah satu identiti yang jelas.",
-    "updates.second": "Kemaskini pasukan dan bahagian sedang dibangunkan.",
-    "updates.secondText": "Maklumat pengambilan dan operasi akan diterbitkan selepas pasukan disahkan.",
-    "careers.kicker": "Kerjaya / Kolaborasi",
-    "careers.title": "Bantu membina organisasi.",
-    "careers.body": "Kami terbuka kepada individu yang mempunyai pertimbangan baik, rasa ingin tahu dan komitmen dalam pembangunan, pendidikan, operasi serta sokongan pelanggan.",
-    "careers.button": "Perkenalkan diri",
-    "contact.kicker": "Pertanyaan",
-    "contact.title": "Mulakan perbualan.",
-    "contact.body": "Pilih topik dan berikan penerangan ringkas tentang keperluan anda.",
-    "form.topic": "Topik",
-    "form.general": "Pertanyaan umum",
-    "form.education": "Pendidikan",
-    "form.services": "Perkhidmatan dalam talian",
-    "form.merch": "Merchandise",
-    "form.careers": "Kerjaya",
-    "form.name": "Nama",
-    "form.email": "Emel",
-    "form.message": "Mesej",
-    "form.submit": "Hantar pertanyaan",
-    "footer.summary": "Pendidikan / Perkhidmatan Digital / Merchandise",
-    "footer.contact": "Hubungi",
-    "footer.privacy": "Privasi",
-    "footer.terms": "Terma",
-    "footer.rights": "Hak cipta terpelihara."
+    "nav.about":"Tentang","nav.platform":"Bahagian","nav.projects":"Karya","nav.careers":"Kerjaya","nav.contact":"Hubungi <span>↗</span>",
+    "hero.eyebrow":"Sistem aktif / Organisasi 2026","hero.title":"Membina apa yang seterusnya.",
+    "hero.lede":"Pendidikan, perkhidmatan digital dan merchandise — diurus melalui satu organisasi berwawasan.",
+    "hero.primary":"Teroka bahagian kami","hero.secondary":"Bercakap dengan pasukan <span>↗</span>",
+    "node.education":"Pendidikan","node.services":"Perkhidmatan Digital","node.merch":"Merchandise","panel.footer":"Satu organisasi",
+    "about.label":"Profil organisasi","about.kicker":"Kenapa Hiruko Yuki wujud","about.title":"Organisasi yang dibina untuk hasil berguna dan berpusatkan manusia.",
+    "about.lead":"Hiruko Yuki Corp sedang membangunkan pendekatan bersepadu untuk pendidikan, sokongan digital dan merchandise.",
+    "about.body":"Kami bermula dengan asas yang jelas: komunikasi boleh dipercayai, perkhidmatan praktikal dan budaya pasukan yang membolehkan pertumbuhan teliti. Organisasi ini disusun untuk berkembang tanpa kehilangan tujuan.",
+    "platform.label":"Bahagian utama","platform.title":"Tiga sistem.<br>Satu piawaian operasi.",
+    "platform.educationLabel":"Pembelajaran & pembangunan","platform.education":"Pendidikan",
+    "platform.educationBody":"Sumber pembelajaran mudah diakses dan peluang perkembangan untuk individu serta kumpulan.",
+    "platform.servicesLabel":"Operasi digital","platform.services":"Perkhidmatan Dalam Talian",
+    "platform.servicesBody":"Sokongan digital praktikal dan perkhidmatan pelanggan yang jelas untuk pelbagai keperluan dalam talian.",
+    "platform.merchLabel":"Objek & identiti","platform.merch":"Merchandise",
+    "platform.merchBody":"Produk tersuai yang bermakna untuk komuniti, organisasi, acara dan projek beridentiti.",
+    "projects.label":"Karya terpilih","projects.title":"Apa yang sedang dibina.","projects.education":"Pendidikan","projects.educationTitle":"Pembelajaran lebih mudah dicapai",
+    "projects.services":"Perkhidmatan Digital","projects.servicesTitle":"Sistem sokongan yang lebih manusiawi","projects.merch":"Merchandise","projects.merchTitle":"Objek dengan identiti organisasi",
+    "news.label":"Isyarat terkini","news.first":"Hiruko Yuki Corp memulakan pembangunan organisasi.","news.firstBody":"Pendidikan dan perkhidmatan dalam talian sedang dibina di bawah satu identiti operasi.",
+    "news.second":"Kemas kini struktur pasukan dan pengambilan.","news.secondBody":"Maklumat bahagian dan kolaborasi akan diterbitkan selepas pasukan disahkan.",
+    "careers.kicker":"Kerjaya / Kolaborasi","careers.title":"Bina sistem bersama kami.",
+    "careers.body":"Kami mencari individu boleh dipercayai dalam pembangunan, pendidikan, operasi dan perkhidmatan pelanggan — khususnya mereka yang bersedia membina sebelum struktur lengkap.",
+    "careers.button":"Perkenalkan diri","contact.label":"Mulakan dialog","contact.title":"Beritahu keperluan anda.",
+    "contact.body":"Pilih topik dan kongsi konteks yang cukup supaya pasukan berkaitan boleh bertindak.",
+    "form.topic":"Topik","form.general":"Pertanyaan umum","form.education":"Pendidikan","form.services":"Perkhidmatan dalam talian","form.merch":"Merchandise","form.careers":"Kerjaya","form.name":"Nama","form.email":"Emel","form.message":"Mesej","form.submit":"Hantar pertanyaan",
+    "footer.summary":"Pendidikan / Perkhidmatan Digital / Merchandise","footer.status":"Organisasi bebas / Malaysia"
   }
 };
 
-const languageButton = document.querySelector(".language-button");
+const languageButton = document.querySelector(".nav-menu");
 let currentLanguage = "en";
+document.querySelectorAll("[data-i18n]").forEach((el) => el.dataset.original = el.innerHTML);
 
-document.querySelectorAll("[data-i18n]").forEach((element) => {
-  element.dataset.original = element.innerHTML;
-});
+const langControl = document.querySelector(".nav-menu");
+let languageButtonEl = null;
+const toggle = document.createElement("button");
+toggle.type = "button";
+toggle.className = "language-toggle";
+toggle.textContent = "BM";
+toggle.style.cssText = "width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:white;font-size:10px;cursor:pointer";
+langControl.appendChild(toggle);
 
 function applyLanguage(language) {
   currentLanguage = language;
   document.documentElement.lang = language === "ms" ? "ms" : "en";
-  languageButton.textContent = language === "ms" ? "EN" : "BM";
-  languageButton.setAttribute("aria-label", language === "ms" ? "Switch to English" : "Switch to Bahasa Melayu");
-
-  document.querySelectorAll("[data-i18n]").forEach((element) => {
-    const key = element.dataset.i18n;
-    if (language === "ms" && translations.ms[key]) {
-      element.innerHTML = translations.ms[key];
-    } else if (language === "en") {
-      element.innerHTML = element.dataset.original;
-    }
+  toggle.textContent = language === "ms" ? "EN" : "BM";
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    el.innerHTML = language === "ms" && translations.ms[el.dataset.i18n] ? translations.ms[el.dataset.i18n] : el.dataset.original;
   });
   localStorage.setItem("hyc-language", language);
 }
-
-languageButton.addEventListener("click", () => applyLanguage(currentLanguage === "en" ? "ms" : "en"));
-
+toggle.addEventListener("click", () => applyLanguage(currentLanguage === "en" ? "ms" : "en"));
 if (localStorage.getItem("hyc-language") === "ms") applyLanguage("ms");
 
 const menuButton = document.querySelector(".menu-button");
@@ -110,29 +61,20 @@ menuButton.addEventListener("click", () => {
   menuButton.setAttribute("aria-expanded", String(open));
 });
 navMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
-  menuButton.classList.remove("open");
-  navMenu.classList.remove("open");
-  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.classList.remove("open"); navMenu.classList.remove("open"); menuButton.setAttribute("aria-expanded","false");
 }));
 
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } });
+}, { threshold:.12 });
+document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 
-const contactForm = document.querySelector("#contact-form");
-contactForm.addEventListener("submit", (event) => {
+const form = document.querySelector("#contact-form");
+form.addEventListener("submit", (event) => {
   event.preventDefault();
-  const status = contactForm.querySelector(".form-status");
-  status.textContent = currentLanguage === "ms"
-    ? "Maklumat pertanyaan telah direkodkan dalam pratonton ini."
+  form.querySelector(".form-status").textContent = currentLanguage === "ms"
+    ? "Pertanyaan telah direkodkan dalam pratonton ini."
     : "Your enquiry has been captured in this preview.";
-  contactForm.reset();
+  form.reset();
 });
-
 document.querySelector("#year").textContent = new Date().getFullYear();
