@@ -7,8 +7,9 @@ const translations = {
     "nav.careers": "Kerjaya",
     "nav.contact": "Hubungi kami",
     "hero.eyebrow": "Pendidikan • Perkhidmatan digital • Merchandise",
-    "hero.title": "Idea yang berguna.<br><em>Dibina untuk kehidupan sebenar.</em>",
-    "hero.lede": "Hiruko Yuki Corp menyatukan pembelajaran, perkhidmatan digital praktikal dan produk yang dibuat dengan teliti dalam satu organisasi yang sedang berkembang.",
+    "hero.title": "Hiruko Yuki<br><em>Corp.</em>",
+    "hero.tagline": "Idea berguna, dibina untuk kehidupan sebenar.",
+    "hero.lede": "Hiruko Yuki Corp menyatukan pembelajaran, khidmat digital dan produk bermakna.",
     "hero.explore": "Teroka bidang kami",
     "hero.contact": "Bercakap dengan pasukan <span aria-hidden=\"true\">→</span>",
     "visual.label": "Organisasi kami",
@@ -184,9 +185,17 @@ document.querySelectorAll(".product-button").forEach((button) => {
   button.addEventListener("click", () => {
     const topic = document.querySelector("#topic");
     const message = document.querySelector("textarea[name='message']");
-    topic.value = button.dataset.product.includes("Learning") ? (currentLanguage === "ms" ? "Pendidikan" : "Education") : button.dataset.product.includes("merchandise") ? (currentLanguage === "ms" ? "Merchandise" : "Merchandise") : (currentLanguage === "ms" ? "Perkhidmatan dalam talian" : "Online service");
-    message.value = `I am interested in: ${button.dataset.product}`;
+    const productNames = {
+      "Custom merchandise": "Merchandise tersuai",
+      "Learning resources": "Sumber pembelajaran",
+      "Online support": "Sokongan dalam talian"
+    };
+    topic.value = button.dataset.topic;
+    message.value = currentLanguage === "ms"
+      ? `Saya berminat dengan: ${productNames[button.dataset.product]}`
+      : `I am interested in: ${button.dataset.product}`;
     document.querySelector("#contact").scrollIntoView({ behavior: "smooth" });
+    message.focus({ preventScroll: true });
   });
 });
 
@@ -194,10 +203,26 @@ const contactForm = document.querySelector("#contact-form");
 contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
   const status = contactForm.querySelector(".form-status");
-  status.textContent = currentLanguage === "ms"
-    ? "Maklumat anda telah direkodkan dalam peranti ini. Sambungkan email atau CRM untuk menerima pertanyaan."
-    : "Your information has been captured in this preview. Connect email or a CRM to receive submissions.";
-  contactForm.reset();
+  const formData = new FormData(contactForm);
+  const enquiry = [
+    `Topic: ${document.querySelector("#topic").selectedOptions[0].textContent}`,
+    `Name: ${formData.get("name")}`,
+    `Email: ${formData.get("email")}`,
+    "",
+    formData.get("message")
+  ].join("\n");
+  const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(enquiry)}`;
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+  const prompt = document.createTextNode(currentLanguage === "ms"
+    ? "Jika WhatsApp tidak dibuka, gunakan pautan ini untuk meneruskan dan menghantar pertanyaan. "
+    : "If WhatsApp did not open, use this link to continue and send your enquiry. ");
+  const link = document.createElement("a");
+  link.href = whatsappUrl;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = currentLanguage === "ms" ? "Buka WhatsApp" : "Open WhatsApp";
+  status.replaceChildren(prompt, link);
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();

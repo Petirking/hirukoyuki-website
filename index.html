@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101b2d">
+    <meta name="theme-color" content="#d8edf8">
     <meta name="description" content="Hiruko Yuki Corp — education, merchandise, online services and customer support, built with care.">
     <title>Hiruko Yuki Corp</title>
     <link rel="stylesheet" href="styles.css">
@@ -31,21 +31,20 @@
 
     <main>
       <section class="hero">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="A small group sharing ideas around a table" fetchpriority="high">
         <div class="hero-grid shell">
           <div class="hero-copy reveal">
             <p class="eyebrow" data-i18n="hero.eyebrow">Education • Digital services • Merchandise</p>
-            <h1 data-i18n="hero.title">Useful ideas.<br><em>Built for real life.</em></h1>
-            <p class="hero-lede" data-i18n="hero.lede">Hiruko Yuki Corp brings learning, practical digital services and thoughtfully made merchandise together in one growing organisation.</p>
+            <h1 data-i18n="hero.title">Hiruko Yuki<br><em>Corp.</em></h1>
+            <p class="hero-tagline" data-i18n="hero.tagline">Useful ideas, built for real life.</p>
+            <p class="hero-lede" data-i18n="hero.lede">Learning, digital services and thoughtful products, brought together by Hiruko Yuki Corp.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="#services" data-i18n="hero.explore">Explore what we do</a>
               <a class="text-link" href="#contact" data-i18n="hero.contact">Talk to our team <span aria-hidden="true">→</span></a>
             </div>
           </div>
 
-          <div class="hero-visual reveal" aria-label="Hiruko Yuki organisation overview">
-            <div class="orbit orbit-one"></div>
-            <div class="orbit orbit-two"></div>
-            <div class="visual-card">
+          <aside class="hero-visual reveal" aria-label="Hiruko Yuki areas of work">
               <span class="visual-label" data-i18n="visual.label">Our organisation</span>
               <div class="visual-row">
                 <span class="visual-number">01</span>
@@ -68,8 +67,7 @@
                   <small data-i18n="visual.merchandiseSub">Made to be remembered</small>
                 </div>
               </div>
-            </div>
-          </div>
+          </aside>
         </div>
       </section>
 
@@ -186,19 +184,19 @@
               <div class="product-art product-art-one" aria-hidden="true"><span>Custom item</span></div>
               <h3 data-i18n="products.custom">Custom merchandise</h3>
               <p data-i18n="products.customBody">For teams, communities and events.</p>
-              <button class="product-button" type="button" data-product="Custom merchandise" data-i18n="products.request">Request quote</button>
+              <button class="product-button" type="button" data-product="Custom merchandise" data-topic="merchandise" data-i18n="products.request">Request quote</button>
             </article>
             <article class="product-card reveal">
               <div class="product-art product-art-two" aria-hidden="true"><span>Learning</span></div>
               <h3 data-i18n="products.learning">Learning resources</h3>
               <p data-i18n="products.learningBody">For individuals and learning groups.</p>
-              <button class="product-button" type="button" data-product="Learning resources" data-i18n="products.request">Request quote</button>
+              <button class="product-button" type="button" data-product="Learning resources" data-topic="education" data-i18n="products.request">Request quote</button>
             </article>
             <article class="product-card reveal">
               <div class="product-art product-art-three" aria-hidden="true"><span>Support</span></div>
               <h3 data-i18n="products.support">Online support</h3>
               <p data-i18n="products.supportBody">Discuss a service tailored to your needs.</p>
-              <button class="product-button" type="button" data-product="Online support" data-i18n="products.request">Request quote</button>
+              <button class="product-button" type="button" data-product="Online support" data-topic="online-service" data-i18n="products.request">Request quote</button>
             </article>
           </div>
         </div>
@@ -253,11 +251,11 @@
             <label>
               <span data-i18n="form.topic">Topic</span>
               <select name="topic" id="topic">
-                <option data-i18n="form.optionGeneral">General enquiry</option>
-                <option data-i18n="form.optionEducation">Education</option>
-                <option data-i18n="form.optionService">Online service</option>
-                <option data-i18n="form.optionMerch">Merchandise</option>
-                <option data-i18n="form.optionCareer">Careers</option>
+                <option value="general" data-i18n="form.optionGeneral">General enquiry</option>
+                <option value="education" data-i18n="form.optionEducation">Education</option>
+                <option value="online-service" data-i18n="form.optionService">Online service</option>
+                <option value="merchandise" data-i18n="form.optionMerch">Merchandise</option>
+                <option value="careers" data-i18n="form.optionCareer">Careers</option>
               </select>
             </label>
             <label>
