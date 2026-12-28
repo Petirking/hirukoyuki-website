@@ -11,6 +11,9 @@ const translations = {
     "hero.lede": "Hiruko Yuki Corp menyatukan pembelajaran, perkhidmatan digital praktikal dan produk yang dibuat dengan teliti dalam satu organisasi yang sedang berkembang.",
     "hero.explore": "Teroka bidang kami",
     "hero.contact": "Bercakap dengan pasukan <span aria-hidden=\"true\">→</span>",
+    "hero.statsAreas": "Bidang utama",
+    "hero.statsSupport": "Minda pelanggan",
+    "hero.statsStandard": "Piawaian sepunya",
     "visual.label": "Organisasi kami",
     "visual.education": "Pendidikan",
     "visual.educationSub": "Belajar dan berkembang",
@@ -179,6 +182,18 @@ const revealObserver = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+
+const heroVisual = document.querySelector(".hero-visual");
+if (window.matchMedia("(pointer: fine)").matches) {
+  window.addEventListener("pointermove", (event) => {
+    const x = (event.clientX / window.innerWidth - 0.5) * 12;
+    const y = (event.clientY / window.innerHeight - 0.5) * 12;
+    heroVisual.style.setProperty("--pointer-x", `${x}px`);
+    heroVisual.style.setProperty("--pointer-y", `${y}px`);
+    heroVisual.querySelector(".visual-card").style.marginLeft = `${x * 0.45}px`;
+    heroVisual.querySelector(".visual-card").style.marginTop = `${y * 0.45}px`;
+  });
+}
 
 document.querySelectorAll(".product-button").forEach((button) => {
   button.addEventListener("click", () => {
