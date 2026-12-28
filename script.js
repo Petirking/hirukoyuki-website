@@ -5,6 +5,7 @@ const translations = {
     "hero.lede":"Pendidikan, perkhidmatan digital dan merchandise — diurus melalui satu organisasi berwawasan.",
     "hero.primary":"Teroka bahagian kami","hero.secondary":"Bercakap dengan pasukan <span>↗</span>",
     "node.education":"Pendidikan","node.services":"Perkhidmatan Digital","node.merch":"Merchandise","panel.footer":"Satu organisasi",
+    "index.education":"Pendidikan","index.services":"Perkhidmatan digital","index.merch":"Merchandise","index.status":"Organisasi sedang berkembang",
     "about.label":"Profil organisasi","about.kicker":"Kenapa Hiruko Yuki wujud","about.title":"Organisasi yang dibina untuk hasil berguna dan berpusatkan manusia.",
     "about.lead":"Hiruko Yuki Corp sedang membangunkan pendekatan bersepadu untuk pendidikan, sokongan digital dan merchandise.",
     "about.body":"Kami bermula dengan asas yang jelas: komunikasi boleh dipercayai, perkhidmatan praktikal dan budaya pasukan yang membolehkan pertumbuhan teliti. Organisasi ini disusun untuk berkembang tanpa kehilangan tujuan.",
