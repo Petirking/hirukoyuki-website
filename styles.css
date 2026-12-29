@@ -165,7 +165,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .product-art-three { background: var(--blue-surface); }
 .product-card h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 24px; }
 .product-card p { min-height: 48px; color: var(--muted); }
-.product-button { width: 100%; height: 48px; border: 1px solid #a8cbdd; background: transparent; color: var(--ink); cursor: pointer; transition: background .2s, color .2s; }
+.product-button { width: 100%; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #a8cbdd; background: transparent; color: var(--ink); text-align: center; text-decoration: none; cursor: pointer; transition: background .2s, color .2s; }
 .product-button:hover { background: var(--ink); color: var(--white); }
 
 .news-section { background: var(--paper); }
