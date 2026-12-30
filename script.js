@@ -4,12 +4,13 @@ const translations = {
     "nav.about": "Tentang",
     "nav.services": "Cabang kami",
     "nav.work": "Aktiviti",
-    "nav.careers": "Sertai kami",
+    "nav.careers": "Terlibat",
     "nav.contact": "Hubungi kami",
     "hero.eyebrow": "Pendidikan SPM & menengah • Komuniti fotografi • Pembangunan",
     "hero.title": "Hiruko Yuki<br><em>Corp.</em>",
-    "hero.tagline": "Ilmu, kreativiti dan teknologi berkembang bersama.",
-    "hero.lede": "Kami berkembang satu cabang pada satu masa: pendidikan untuk pelajar sekolah menengah dan calon SPM, komuniti fotografi serta bahagian pembangun yang sedang dibentuk.",
+    "hero.tagline": "Saluran pembelajaran SPM dan komuniti fotografi sudah aktif. Cabang pembangun masih dalam pembangunan.",
+    "hero.lede": "Aktiviti kami sekarang ialah saluran pembelajaran Telegram bebas untuk pelajar sekolah menengah dan calon SPM, serta komuniti fotografi. Maklumat cabang pembangun akan dikongsi selepas disahkan.",
+    "hero.photoNote": "Foto stok sebagai ilustrasi; bukan foto ahli kami.",
     "hero.explore": "Teroka cabang kami",
     "hero.contact": "Hubungi kami <span aria-hidden=\"true\">→</span>",
     "visual.label": "Cabang kami",
@@ -20,30 +21,30 @@ const translations = {
     "visual.merchandise": "Pembangunan",
     "visual.merchandiseSub": "Cabang baharu sedang dibentuk",
     "trust.people": "Belajar bersama",
-    "trust.peopleSub": "Menyokong pelajar SPM",
+    "trust.peopleSub": "Sumber dan kemas kini pembelajaran di Telegram",
     "trust.practical": "Komuniti kreatif",
     "trust.practicalSub": "Berkongsi kemahiran dan idea",
     "trust.growth": "Berkembang berperingkat",
-    "trust.growthSub": "Cabang baharu diumumkan apabila sedia",
+    "trust.growthSub": "Cabang baharu diumumkan selepas disahkan",
     "about.eyebrow": "Tentang Hiruko Yuki Corp",
     "about.title": "Berkembang melalui ilmu, kreativiti dan idea.",
-    "about.lead": "Hiruko Yuki Corp menghimpunkan pendidikan untuk pelajar sekolah menengah dan calon SPM, komuniti fotografi serta bahagian pembangun yang sedang dibentuk.",
-    "about.body": "Saluran Telegram pendidikan dan komuniti fotografi kami sudah aktif. Cabang pembangun masih dalam perancangan dan maklumat akan dikongsi apabila sedia. Cabang lain mungkin menyusul.",
+    "about.lead": "Hiruko Yuki Corp kini mempunyai saluran pembelajaran Telegram yang aktif untuk pelajar sekolah menengah dan calon SPM, serta komuniti fotografi yang aktif.",
+    "about.body": "Cabang pembangun sedang dibangunkan; skop, perkhidmatan dan tarikh pelancarannya belum diumumkan. Cabang tambahan hanya akan diterangkan di sini selepas disahkan.",
     "about.link": "Teroka cabang kami <span aria-hidden=\"true\">→</span>",
     "services.eyebrow": "Cabang kami",
-    "services.title": "Tiga komuniti, berkembang mengikut rentak masing-masing.",
-    "services.education": "Pendidikan SPM & Sekolah Menengah",
-    "services.educationBody": "Komuniti pembelajaran untuk pelajar sekolah menengah dan calon SPM, dengan sumber serta kemas kini dikongsi melalui Telegram.",
+    "services.title": "Aktif: saluran pembelajaran SPM dan komuniti fotografi. Dalam pembangunan: cabang pembangun.",
+    "services.education": "Pembelajaran SPM & Menengah",
+    "services.educationBody": "Saluran Telegram bebas yang berkongsi sumber dan kemas kini pembelajaran untuk pelajar sekolah menengah dan calon SPM. Saluran ini bukan badan peperiksaan rasmi.",
     "services.learn": "Sertai saluran Telegram <span aria-hidden=\"true\">→</span>",
     "services.online": "Komuniti Fotografi",
-    "services.onlineBody": "Ruang untuk berkongsi fotografi, berhubung dan berkembang bersama. Peluang kolaborasi mungkin berkembang mengikut komuniti.",
+    "services.onlineBody": "Komuniti aktif untuk mereka yang berminat dengan fotografi berkongsi karya dan berhubung. Sebarang kolaborasi terancang akan diumumkan secara berasingan.",
     "services.explore": "Tanya tentang komuniti <span aria-hidden=\"true\">→</span>",
-    "services.merchandise": "Bahagian Pembangun",
-    "services.merchandiseBody": "Cabang baharu untuk pembangun dan projek digital. Ia masih dibentuk; maklumat kumpulan akan dikongsi apabila sedia.",
-    "services.see": "Tanya tentang projek akan datang <span aria-hidden=\"true\">→</span>",
-    "work.eyebrow": "Dalam cabang kami",
-    "work.title": "Yang sedang berjalan dan yang sedang berkembang.",
-    "work.body": "Pendidikan dan fotografi sudah bermula; bahagian pembangun sedang dirancang. Cabang lain mungkin ditambah kemudian.",
+    "services.merchandise": "Cabang Pembangun",
+    "services.merchandiseBody": "Cabang ini sedang dibangunkan. Skop, tarikh pelancaran dan sebarang perkhidmatan belum diumumkan.",
+    "services.see": "Tanya tentang kemas kini cabang <span aria-hidden=\"true\">→</span>",
+    "work.eyebrow": "Aktiviti semasa",
+    "work.title": "Yang aktif dan yang sedang dibangunkan.",
+    "work.body": "Saluran pembelajaran Telegram dan komuniti fotografi sudah aktif. Cabang pembangun masih dalam pembangunan; skop dan maklumat pelancarannya belum disahkan.",
     "work.educationType": "Pendidikan",
     "work.educationTitle": "Pembelajaran untuk calon SPM",
     "work.servicesType": "Fotografi",
@@ -52,44 +53,43 @@ const translations = {
     "work.merchTitle": "Cabang digital baharu sedang dibentuk",
     "products.eyebrow": "Cari komuniti anda",
     "products.title": "Pilih tempat untuk bermula.",
-    "products.body": "Sertai saluran pendidikan SPM, berhubung dengan komuniti fotografi atau ikuti perkembangan bahagian pembangun.",
-    "products.custom": "Pendidikan SPM di Telegram",
+    "products.body": "Sertai saluran pembelajaran SPM yang aktif, tanya tentang komuniti fotografi atau minta kemas kini cabang pembangun yang sedang dibentuk.",
+    "products.custom": "Saluran Pembelajaran SPM di Telegram",
     "products.customBody": "Kemas kini pembelajaran dan sumber untuk pelajar sekolah menengah serta calon SPM.",
     "products.join": "Sertai Telegram",
     "products.learning": "Komuniti fotografi",
     "products.learningBody": "Berhubung dengan mereka yang minat fotografi dan kolaborasi kreatif.",
     "products.askJoin": "Tanya tentang penyertaan",
-    "products.support": "Bahagian pembangun",
-    "products.supportBody": "Cabang baharu sedang dibentuk. Maklumat kumpulan akan dikongsi apabila sedia.",
+    "products.support": "Cabang pembangun",
+    "products.supportBody": "Cabang ini belum dibuka. Maklumat akan dikongsi selepas perancangannya disahkan.",
     "products.askUpdates": "Tanya tentang kemas kini",
     "news.eyebrow": "Berita dan kemas kini",
-    "news.title": "Daripada pasukan kami.",
+    "news.title": "Kemas kini Hiruko Yuki.",
     "news.first": "Komuniti pendidikan SPM terus berkembang.",
     "news.firstBody": "Saluran Telegram pendidikan dan komuniti fotografi kami sudah aktif, sementara cabang pembangun sedang dibentuk.",
-    "news.second": "Lebih banyak cabang akan menyusul.",
-    "news.secondBody": "Maklumat akan dikongsi apabila setiap komuniti dan projek sedia.",
-    "careers.eyebrow": "Komuniti dan kolaborasi",
-    "careers.title": "Berkembang bersama cabang kami.",
-    "careers.body": "Kami mengalu-alukan pelajar, jurugambar, individu kreatif dan pembangun yang ingin menyumbang. Ruang untuk bekerjasama akan dikongsi berperingkat seiring perkembangan setiap cabang.",
-    "careers.button": "Tanya tentang kolaborasi",
+    "news.planning": "DALAM PEMBANGUNAN",
+    "news.second": "Cabang pembangun masih dalam perancangan.",
+    "news.secondBody": "Skop dan tarikh pelancaran belum disahkan. Kemas kini akan dikongsi di sini apabila maklumat tersedia.",
+    "careers.eyebrow": "Penyertaan komuniti",
+    "careers.title": "Cari cara untuk turut serta.",
+    "careers.body": "Ini ialah jemputan untuk menyertai komuniti, bukan pengumuman kekosongan kerja. Sertai saluran SPM atau tanya tentang komuniti fotografi. Cabang pembangun belum dibuka.",
+    "careers.button": "Tanya cara untuk turut serta",
     "contact.eyebrow": "Hubungi kami",
     "contact.title": "Hubungi cabang yang anda minati.",
-    "contact.body": "Tanya tentang pendidikan SPM, komuniti fotografi atau projek pembangun akan datang. Kongsi sedikit konteks dan kami akan tunjukkan arah yang sesuai.",
-    "contact.whatsapp": "Mesej pasukan kami",
+    "contact.body": "Tanya tentang saluran pembelajaran SPM atau komuniti fotografi yang aktif, atau minta kemas kini cabang pembangun. Borang ini menyediakan draf WhatsApp; anda memilih penerima dalam aplikasi WhatsApp.",
+    "contact.whatsapp": "Buka WhatsApp dengan draf mesej",
     "form.topic": "Topik",
     "form.optionGeneral": "Pertanyaan umum",
     "form.optionEducation": "Pendidikan SPM",
     "form.optionPhotography": "Komuniti fotografi",
-    "form.optionDevelopment": "Bahagian pembangun",
+    "form.optionDevelopment": "Cabang pembangun",
     "form.optionCollaboration": "Kolaborasi",
     "form.name": "Nama",
     "form.email": "Emel",
     "form.message": "Mesej",
-    "form.submit": "Hantar mesej",
-    "footer.tagline": "Pendidikan SPM • Komuniti Fotografi • Pembangunan",
+    "form.submit": "Teruskan ke WhatsApp",
+    "footer.tagline": "Pembelajaran SPM • Fotografi • Cabang pembangun dalam pembangunan",
     "footer.contact": "Hubungi",
-    "footer.privacy": "Privasi",
-    "footer.terms": "Terma",
     "footer.rights": "Hak cipta terpelihara."
   }
 };
@@ -187,13 +187,17 @@ document.querySelectorAll(".product-button").forEach((button) => {
   button.addEventListener("click", () => {
     const topic = document.querySelector("#topic");
     const message = document.querySelector("textarea[name='message']");
-    const productNames = currentLanguage === "ms"
-      ? { "Photography community": "komuniti fotografi", "Developer projects": "projek pembangun" }
-      : { "Photography community": "the photography community", "Developer projects": "the developer division" };
+    const productMessages = currentLanguage === "ms"
+      ? {
+          "Photography community": "Saya ingin bertanya tentang penyertaan dalam komuniti fotografi.",
+          "Developer projects": "Saya ingin menerima kemas kini tentang cabang pembangun apabila tersedia."
+        }
+      : {
+          "Photography community": "I would like to ask about joining the photography community.",
+          "Developer projects": "I would like to receive updates about the developer branch when available."
+        };
     topic.value = button.dataset.topic;
-    message.value = currentLanguage === "ms"
-      ? `Saya ingin mengetahui lebih lanjut tentang ${productNames[button.dataset.product]}.`
-      : `I would like to know more about ${productNames[button.dataset.product]}.`;
+    message.value = productMessages[button.dataset.product];
     document.querySelector("#contact").scrollIntoView({ behavior: "smooth" });
     message.focus({ preventScroll: true });
   });
@@ -215,8 +219,8 @@ contactForm.addEventListener("submit", (event) => {
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 
   const prompt = document.createTextNode(currentLanguage === "ms"
-    ? "Jika WhatsApp tidak dibuka, gunakan pautan ini untuk meneruskan dan menghantar pertanyaan. "
-    : "If WhatsApp did not open, use this link to continue and send your enquiry. ");
+    ? "Jika WhatsApp tidak terbuka, gunakan pautan ini untuk membuka draf mesej. "
+    : "If WhatsApp did not open, use this link to open the prepared message draft. ");
   const link = document.createElement("a");
   link.href = whatsappUrl;
   link.target = "_blank";
