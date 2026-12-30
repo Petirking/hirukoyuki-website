@@ -10,7 +10,6 @@ const translations = {
     "hero.title": "Hiruko Yuki<br><em>Corp.</em>",
     "hero.tagline": "Saluran pembelajaran SPM dan komuniti fotografi sudah aktif. Cabang pembangun masih dalam pembangunan.",
     "hero.lede": "Aktiviti kami sekarang ialah saluran pembelajaran Telegram bebas untuk pelajar sekolah menengah dan calon SPM, serta komuniti fotografi. Maklumat cabang pembangun akan dikongsi selepas disahkan.",
-    "hero.photoNote": "Foto stok sebagai ilustrasi; bukan foto ahli kami.",
     "hero.explore": "Teroka cabang kami",
     "hero.contact": "Hubungi kami <span aria-hidden=\"true\">→</span>",
     "visual.label": "Cabang kami",
@@ -228,5 +227,3 @@ contactForm.addEventListener("submit", (event) => {
   link.textContent = currentLanguage === "ms" ? "Buka WhatsApp" : "Open WhatsApp";
   status.replaceChildren(prompt, link);
 });
-
-document.querySelector("#year").textContent = new Date().getFullYear();
