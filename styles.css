@@ -361,7 +361,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   letter-spacing: 1px;
   white-space: nowrap;
 }
-.project-status-live { background: #e7f5ed; border-color: #a6d2b6; color: #286342; }
+.project-status-launched { background: #e7f5ed; border-color: #a6d2b6; color: #286342; }
 .education-project-card h3 {
   margin: 32px 0 12px;
   font-family: var(--serif);
