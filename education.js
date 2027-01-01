@@ -4,7 +4,7 @@ const educationMalay = {
   "nav.team": "Pasukan Kami",
   "nav.vision": "Visi & Misi",
   "nav.contact": "Hubungi kami",
-  "hero.eyebrow": "HIRUKO YUKI CORP • PENDIDIKAN",
+  "hero.eyebrow": "HIRUKO YUKI EDUCATION • SPM SCOREE",
   "hero.title": "Pembelajaran dengan tujuan.",
   "hero.lede": "Inisiatif pendidikan kami memberi tumpuan kepada projek bermakna untuk pelajar sekolah menengah dan calon SPM.",
   "hero.button": "Teroka projek kami",
