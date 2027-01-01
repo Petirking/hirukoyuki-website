@@ -8,10 +8,9 @@ const educationMalay = {
   "hero.title": "Pembelajaran dengan tujuan.",
   "hero.lede": "Inisiatif pendidikan kami memberi tumpuan kepada projek bermakna untuk pelajar sekolah menengah dan calon SPM.",
   "hero.button": "Teroka projek kami",
-  "status.eyebrow": "Ringkasan status projek",
-  "status.projects": "Projek",
-  "status.live": "Sudah dilancarkan",
-  "status.incoming": "Dibuka 4 Jan 2027",
+  "hero.artLabel": "BELAJAR • BERKEMBANG • MEMBINA",
+  "hero.artKicker": "SPM • SEKOLAH MENENGAH",
+  "hero.artCaption": "Setiap langkah seterusnya bermula dengan ilmu.",
   "organization.eyebrow": "Mengenali kami",
   "organization.title": "Organisasi Kami",
   "organization.body": "Halaman ini ialah bahagian Pendidikan Hiruko Yuki Corp. Di sini, anda boleh mengenali projek pembelajaran kami untuk pelajar sekolah menengah dan calon SPM, melihat projek yang sudah bermula atau akan datang, serta mendapatkan maklumat yang disahkan tentang penyertaan dalam Pasukan Pendidikan.",
@@ -50,8 +49,8 @@ const languageButton = document.querySelector(".language-toggle");
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const navigation = document.querySelector(".nav");
-const statusPanel = document.querySelector(".education-status-panel");
 const teamPanel = document.querySelector(".education-team-panel");
+const heroVisual = document.querySelector(".education-hero-visual");
 const translatableElements = document.querySelectorAll("[data-edu-i18n]");
 let currentLanguage = localStorage.getItem("hyc-language") === "ms" ? "ms" : "en";
 
@@ -71,8 +70,8 @@ function applyEducationLanguage(language) {
   languageButton.textContent = language === "ms" ? "EN" : "BM";
   languageButton.setAttribute("aria-label", language === "ms" ? "Switch to English" : "Switch to Bahasa Melayu");
   navigation.setAttribute("aria-label", language === "ms" ? "Navigasi Pendidikan" : "Education navigation");
-  statusPanel.setAttribute("aria-label", language === "ms" ? "Status projek pendidikan semasa" : "Current education project status");
   teamPanel.setAttribute("aria-label", language === "ms" ? "Maklumat Pasukan Pendidikan" : "Education team information");
+  heroVisual.setAttribute("aria-label", language === "ms" ? "Ilustrasi pendidikan" : "Education illustration");
   document.querySelectorAll(".brand").forEach((brand) => {
     brand.setAttribute("aria-label", language === "ms" ? "Laman utama Hiruko Yuki Corp" : "Hiruko Yuki Corp home");
   });
