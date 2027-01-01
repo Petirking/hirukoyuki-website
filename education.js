@@ -1,6 +1,7 @@
 const educationMalay = {
   "nav.organization": "Organisasi Kami",
   "nav.projects": "Projek",
+  "nav.team": "Pasukan Kami",
   "nav.vision": "Visi & Misi",
   "nav.contact": "Hubungi kami",
   "hero.eyebrow": "HIRUKO YUKI CORP • PENDIDIKAN",
@@ -13,7 +14,8 @@ const educationMalay = {
   "status.incoming": "Akan dibuka",
   "organization.eyebrow": "Mengenali kami",
   "organization.title": "Organisasi Kami",
-  "organization.body": "Pendidikan ialah salah satu bidang Hiruko Yuki Corp. Kami memberi tumpuan kepada pembangunan projek yang bermanfaat untuk pelajar sekolah menengah dan calon SPM, dengan maklumat yang jelas tentang tujuan dan status setiap projek.",
+  "organization.body": "Halaman ini ialah bahagian Pendidikan Hiruko Yuki Corp. Di sini, anda boleh mengenali projek pembelajaran kami untuk pelajar sekolah menengah dan calon SPM, melihat projek yang sudah bermula atau akan datang, serta mendapatkan maklumat yang disahkan tentang penyertaan dalam Pasukan Pendidikan.",
+  "organization.disclaimer": "Kami ialah inisiatif bebas, bukan sekolah atau badan peperiksaan. Butiran projek dan peluang menyertai pasukan akan dikongsi di sini selepas disahkan.",
   "projects.eyebrow": "Status pelancaran projek",
   "projects.title": "Projek Kami",
   "projects.lede": "Dua projek pendidikan: SPM SCOREE 2027 sudah dilancarkan, manakala Keperluan Pasukan Pendidikan dibuka pada 4 Januari 2027.",
@@ -24,6 +26,15 @@ const educationMalay = {
   "projects.opening": "DIBUKA 4 JANUARI 2027",
   "projects.teamTitle": "Keperluan Pasukan Pendidikan",
   "projects.teamBody": "Maklumat tentang keperluan dan cara menyertai Pasukan Pendidikan akan dikongsi apabila projek ini dibuka pada 4 Januari 2027.",
+  "team.eyebrow": "Pasukan di sebalik usaha ini",
+  "team.title": "Pasukan Kami",
+  "team.body": "Nama ahli, jawatan dan tanggungjawab akan ditambah selepas disahkan. Projek keperluan pasukan dijadualkan dibuka pada 4 Januari 2027; buat masa ini, tiada jawatan khusus diumumkan di halaman ini.",
+  "team.panelEyebrow": "Maklumat pasukan",
+  "team.status": "KEMAS KINI MULAI 4 JAN 2027",
+  "team.positionsLabel": "Jawatan",
+  "team.positions": "Akan diumumkan",
+  "team.requirementsLabel": "Keperluan",
+  "team.requirements": "Maklumat tersedia mulai 4 Januari 2027",
   "vision.eyebrow": "Panduan kami",
   "vision.title": "Visi & Misi",
   "vision.label": "Visi Kami",
@@ -40,6 +51,7 @@ const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const navigation = document.querySelector(".nav");
 const statusPanel = document.querySelector(".education-status-panel");
+const teamPanel = document.querySelector(".education-team-panel");
 const translatableElements = document.querySelectorAll("[data-edu-i18n]");
 let currentLanguage = localStorage.getItem("hyc-language") === "ms" ? "ms" : "en";
 
@@ -60,6 +72,7 @@ function applyEducationLanguage(language) {
   languageButton.setAttribute("aria-label", language === "ms" ? "Switch to English" : "Switch to Bahasa Melayu");
   navigation.setAttribute("aria-label", language === "ms" ? "Navigasi Pendidikan" : "Education navigation");
   statusPanel.setAttribute("aria-label", language === "ms" ? "Status projek pendidikan semasa" : "Current education project status");
+  teamPanel.setAttribute("aria-label", language === "ms" ? "Maklumat Pasukan Pendidikan" : "Education team information");
   document.querySelectorAll(".brand").forEach((brand) => {
     brand.setAttribute("aria-label", language === "ms" ? "Laman utama Hiruko Yuki Corp" : "Hiruko Yuki Corp home");
   });
